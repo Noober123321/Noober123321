@@ -1,66 +1,55 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Welcome to my profile!" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Welcome%20to%20my%20profile!&fontAlign=50&fontAlignY=38&color=0:1a1b3a,50:3a1f6d,100:6d3dd8&fontColor=ffffff" />
+<h3 align="center">Software Developer</h3>
 
-# Noober123321
-
-### Build • Learn • Improve
-
-</div>
-
----
-
-## Software Development & IT
-
-I’m an IHK-qualified application developer who enjoys building practical applications, exploring new technologies and constantly improving step by step.
+<p align="center">
+  I’m an IHK-qualified IT Specialist for Application Development who enjoys building practical applications, exploring new technologies and constantly improving step by step.
+</p>
 
 ---
 
-## Languages
+<h3 align="center">Languages</h3>
 
-![Languages](https://skillicons.dev/icons?i=python,java,cs,html,css,js,ts,kotlin,dart,sql&perline=10)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cs,html,css,js,ts,kotlin,dart&amp;perline=9" alt="Python, Java, C#, HTML, CSS, JavaScript, TypeScript, Kotlin, Dart" />
+</p>
 
-## Frameworks & Technologies
+<p align="center">Familiar with SQL and ABAP as well.</p>
 
-![Tech Stack](https://skillicons.dev/icons?i=fastapi,flutter,vue,unity,docker,linux,git,mongodb&perline=8)
+<h3 align="center">Frameworks &amp; Technologies</h3>
 
-**Also familiar with:** Neo4j, NestJS, .NET MAUI, SAP S/4HANA, Postman
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,flutter,vue,unity,docker,git,mysql&amp;perline=7" alt="FastAPI, Flutter, Vue.js, Unity, Docker, Git, MySQL" />
+</p>
 
----
-
-## Featured Projects
-
-### [Journalist Intelligence Graph](https://github.com/Noober123321/Journalist-Intelligence-Graph)
-A web-based MVP designed to analyze, structure and visualize complex relationships in the media landscape in real time.  
-**Tech:** Python • FastAPI • Flutter Web • Neo4j
-
-### [Direct Printing via Bluetooth](https://github.com/Noober123321/Direct-printing-via-Bluetooth)
-An Android application for direct ESC/POS thermal printing via Bluetooth.  
-**Tech:** Kotlin • Android • Bluetooth
-
-### [StudyTrack](https://github.com/Noober123321/StudyTrack)
-A web application for managing learning goals, tasks and progress.  
-**Tech:** Vue.js • Web Development
+<p align="center">Also familiar with MongoDB, Neo4j, .NET MAUI, Oracle Database, SAP S/4HANA and Postman.</p>
 
 ---
 
-## Currently interested in
+<h3 align="center">Featured Projects</h3>
 
-- Software development
-- Backend and full-stack applications
-- Android development
-- IT infrastructure and practical tools
+<p align="center">
+  <a href="https://github.com/Noober123321/Journalist-Intelligence-Graph"><img src="assets/journalist.svg" width="100%" alt="Journalist Intelligence Graph — Full-stack media intelligence application with interactive graph visualization. Python · FastAPI · Flutter · Neo4j" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Noober123321/Direct-printing-via-Bluetooth"><img src="assets/bluetooth.svg" width="100%" alt="Direct Printing via Bluetooth — Android application for direct ESC/POS thermal printing. Kotlin · Android · Bluetooth" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Noober123321/StudyTrack"><img src="assets/studytrack.svg" width="100%" alt="StudyTrack — Web application for managing learning goals and progress. Vue.js" /></a>
+</p>
 
 ---
 
-## Quote
+<h3 align="center">Currently exploring</h3>
 
-> “Build. Learn. Improve. Repeat.”
+<p align="center">Software Architecture · Backend Development · Automation</p>
 
 ---
 
-<div align="center">
-
-Thanks for visiting my profile 👋
-
-</div>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by!" />
+</p>
