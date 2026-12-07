@@ -1,12 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="83" viewBox="0 0 900 83" role="img" aria-label="Thanks for stopping by!">
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="wave" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset=".5" stop-color="#513087"/>
-      <stop offset="1" stop-color="#0d1117"/>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#24133F"/>
+      <stop offset="100%" stop-color="#4C288B"/>
+    </linearGradient>
+
+    <linearGradient id="wave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="wave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.10"/>
     </linearGradient>
   </defs>
-  <path d="M0 33 Q225 -15 450 33 T900 33 V83 H0 Z" fill="url(#wave)" opacity=".55"/>
-  <path d="M0 52.5 Q225 4.5 450 52.5 T900 52.5 V83 H0 Z" fill="url(#wave)" opacity=".5"/>
-  <text x="450" y="52.5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#c4b5fd">Thanks for stopping by!</text>
+
+  <rect width="1200" height="120" rx="12" fill="url(#footerBg)" opacity="0.92"/>
+
+  <!-- back wave -->
+  <path fill="url(#wave2)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="
+      M0,70 C120,55 240,85 360,70 C480,55 600,85 720,70 C840,55 960,85 1080,70 C1140,62 1170,60 1200,64 L1200,120 L0,120 Z;
+      M0,74 C120,88 240,52 360,74 C480,88 600,52 720,74 C840,88 960,52 1080,74 C1140,80 1170,82 1200,78 L1200,120 L0,120 Z;
+      M0,70 C120,55 240,85 360,70 C480,55 600,85 720,70 C840,55 960,85 1080,70 C1140,62 1170,60 1200,64 L1200,120 L0,120 Z
+      "/>
+  </path>
+
+  <!-- front wave -->
+  <path fill="url(#wave1)">
+    <animate attributeName="d" dur="4.5s" repeatCount="indefinite"
+      values="
+      M0,82 C150,58 300,98 450,82 C600,66 750,96 900,82 C1020,70 1110,72 1200,78 L1200,120 L0,120 Z;
+      M0,78 C150,98 300,58 450,78 C600,98 750,58 900,78 C1020,90 1110,88 1200,84 L1200,120 L0,120 Z;
+      M0,82 C150,58 300,98 450,82 C600,66 750,96 900,82 C1020,70 1110,72 1200,78 L1200,120 L0,120 Z
+      "/>
+  </path>
+
+  <text x="600" y="74"
+        text-anchor="middle"
+        fill="#E9D5FF"
+        font-size="26"
+        font-family="Consolas, Monaco, monospace">
+    Thanks for stopping by!
+  </text>
 </svg>
