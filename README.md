@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Welcome to my profile!" />
+  <img src="assets/banner.svg" width="100%" alt="banner" />
 </p>
 
 <h3 align="center">Software Developer</h3>
@@ -51,5 +51,5 @@
 ---
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by!" />
+  <img src="assets/footer.svg" width="100%" alt="footer" />
 </p>
