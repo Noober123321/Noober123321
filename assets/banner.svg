@@ -1,29 +1,103 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="203" viewBox="0 0 900 203" role="img" aria-label="Welcome to my profile!">
   <defs>
     <radialGradient id="space" cx="50%" cy="50%" r="58%">
       <stop offset="0" stop-color="#45276e"/>
       <stop offset="1" stop-color="#111019"/>
     </radialGradient>
+
     <radialGradient id="light">
       <stop offset="0" stop-color="#a78bfa" stop-opacity=".19"/>
       <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="drift"><stop offset="0" stop-color="#a855f7" stop-opacity=".35"/><stop offset=".5" stop-color="#8656d9" stop-opacity=".17"/><stop offset="1" stop-color="#8656d9" stop-opacity="0"/></radialGradient>
-    <clipPath id="round"><rect width="900" height="203" rx="9"/></clipPath>
+
+    <radialGradient id="drift">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#8656d9" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#8656d9" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="round">
+      <rect width="900" height="203" rx="9"/>
+    </clipPath>
   </defs>
+
   <style>
-    .nebula { animation: breathe 3.8s ease-in-out infinite; transform-origin:450px 100px; }
-    .drift { animation: drift 6s ease-in-out infinite; }
-    .star { animation: twinkle var(--duration) ease-in-out var(--delay) infinite; transform-box:fill-box; transform-origin:center; }
-    @keyframes breathe { 0%,100% { opacity:.15; transform:scale(.88,.88); } 50% { opacity:1; transform:scale(1.13,1.08); } }
-    @keyframes drift { 0%,100% { transform:translateX(-150px); opacity:.4; } 50% { transform:translateX(150px); opacity:1; } }
-    @keyframes twinkle { 0%,100% { opacity:.12; transform:scale(.65); } 50% { opacity:1; transform:scale(1.55); } }
-    @media (prefers-reduced-motion: reduce) { .nebula,.drift,.star { animation:none; } }
+    .nebula {
+      animation: breathe 3.8s ease-in-out infinite;
+      transform-origin: 450px 100px;
+    }
+
+    .drift {
+      animation: drift 6s ease-in-out infinite;
+    }
+
+    .star {
+      animation: twinkle var(--duration) ease-in-out var(--delay) infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    @keyframes breathe {
+      0%, 100% {
+        opacity: .15;
+        transform: scale(.88, .88);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.13, 1.08);
+      }
+    }
+
+    @keyframes drift {
+      0%, 100% {
+        transform: translateX(-150px);
+        opacity: .4;
+      }
+      50% {
+        transform: translateX(150px);
+        opacity: 1;
+      }
+    }
+
+    @keyframes twinkle {
+      0%, 100% {
+        opacity: .12;
+        transform: scale(.65);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.55);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .nebula, .drift, .star {
+        animation: none;
+      }
+    }
   </style>
+
   <g clip-path="url(#round)">
+
+    <!-- Background -->
     <rect width="900" height="203" fill="url(#space)"/>
-    <ellipse class="nebula" opacity=".4" cx="450" cy="100" rx="405" ry="130" fill="url(#light)"/>
-    <ellipse class="drift" cx="450" cy="100" rx="260" ry="125" opacity=".55" fill="url(#drift)"/>
+
+    <!-- Pulsating nebula -->
+    <ellipse class="nebula"
+      opacity=".4"
+      cx="450" cy="100"
+      rx="405" ry="130"
+      fill="url(#light)"/>
+
+    <!-- Moving purple glow -->
+    <ellipse class="drift"
+      cx="450" cy="100"
+      rx="260" ry="125"
+      opacity=".55"
+      fill="url(#drift)"/>
+
+    <!-- Animated stars -->
     <g fill="#d8c9ff">
       <circle class="star" cx="25.5" cy="0" r="2.24" opacity="0.35" style="--duration:1.94s;--delay:-0.80s"/>
       <circle class="star" cx="294" cy="106.5" r="1.15" opacity="0.35" style="--duration:3.78s;--delay:-0.87s"/>
@@ -66,6 +140,16 @@
       <circle class="star" cx="328.5" cy="199.5" r="1.15" opacity="0.46" style="--duration:3.19s;--delay:-0.62s"/>
       <circle class="star" cx="597" cy="103.5" r="2.24" opacity="0.59" style="--duration:2.93s;--delay:-2.33s"/>
     </g>
-    <text x="450" y="117" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#f5f3ff">Welcome to my profile!</text>
+
+    <!-- Title -->
+    <text x="450" y="117"
+      text-anchor="middle"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="48"
+      font-weight="700"
+      fill="#f5f3ff">
+      Welcome to my profile!
+    </text>
+
   </g>
 </svg>
