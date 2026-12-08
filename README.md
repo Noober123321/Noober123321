@@ -24,7 +24,7 @@
   <img src="https://skillicons.dev/icons?i=fastapi,flutter,vue,unity,docker,git,mysql&amp;perline=7" alt="FastAPI, Flutter, Vue.js, Unity, Docker, Git, MySQL" />
 </p>
 
-<p align="center">Also familiar with MongoDB, Neo4j, .NET MAUI, Oracle Database, SAP S/4HANA and Postman.</p>
+<p align="center">Also familiar with AI, MongoDB, Neo4j, .NET MAUI, Oracle Database, SAP S/4HANA and Postman.</p>
 
 ---
 
